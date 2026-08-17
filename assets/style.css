@@ -1,0 +1,77 @@
+/* style.css — AI Resume Screening custom Streamlit theme */
+
+/* Overall page */
+.main {
+    background-color: #f9fafb;
+}
+
+/* Headings */
+h1, h2, h3 {
+    color: #1f2937;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Score cards */
+.score-card {
+    background: linear-gradient(135deg, #4338ca 0%, #6366f1 100%);
+    color: white;
+    padding: 1.25rem 1.5rem;
+    border-radius: 14px;
+    text-align: center;
+    box-shadow: 0 4px 14px rgba(67, 56, 202, 0.25);
+}
+
+.score-card h2 {
+    color: white;
+    margin: 0;
+    font-size: 2.2rem;
+}
+
+.score-card p {
+    margin: 0;
+    opacity: 0.9;
+    font-size: 0.9rem;
+}
+
+/* Skill tags */
+.skill-tag {
+    display: inline-block;
+    padding: 4px 12px;
+    margin: 3px;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+.skill-tag.match {
+    background-color: #d1fae5;
+    color: #065f46;
+}
+
+.skill-tag.missing {
+    background-color: #fee2e2;
+    color: #991b1b;
+}
+
+/* Section container */
+.section-box {
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 1.25rem 1.5rem;
+    margin-bottom: 1rem;
+}
+
+/* Buttons */
+.stButton>button, .stDownloadButton>button {
+    background-color: #4338ca;
+    color: white;
+    border-radius: 8px;
+    border: none;
+    padding: 0.5rem 1.25rem;
+    font-weight: 600;
+}
+
+.stButton>button:hover, .stDownloadButton>button:hover {
+    background-color: #3730a3;
+}

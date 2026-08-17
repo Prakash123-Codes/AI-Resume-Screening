@@ -1,0 +1,7 @@
+# Optional: enables noun-chunk fallback skill extraction in
+# utils/skill_extractor.py. The app runs fine without this —
+# it just uses keyword-based skill matching instead.
+#
+# spaCy's Python 3.14 wheel support has been inconsistent across
+# releases. If this install fails, skip it — nothing else breaks.
+spacy>=3.8.14

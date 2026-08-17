@@ -1,0 +1,9 @@
+# Core dependencies — all have Python 3.14 wheels, no compiler needed.
+streamlit>=1.38
+sentence-transformers>=3.0
+scikit-learn>=1.7.2
+PyPDF2>=3.0.1
+reportlab>=4.2.2
+pandas>=2.2.2
+numpy>=1.26
+torch>=2.9
