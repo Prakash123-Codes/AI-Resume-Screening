@@ -1,21 +1,20 @@
-<<<<<<< HEAD
-# 🧠 AI Resume Screening
+# AI Resume Screening
 
 An AI-powered Streamlit app that matches a resume against a job description using semantic similarity (Sentence Transformers), highlights matching/missing skills, estimates ATS-friendliness, and generates a downloadable PDF report.
 
 ## Features
 
-- ✅ Upload Resume (PDF)
-- ✅ Paste Job Description
-- ✅ AI Resume Matching (Sentence Transformers)
-- ✅ Match Score (%)
-- ✅ Missing Skills Detection
-- ✅ Resume Skill Extraction
-- ✅ Strengths & Weaknesses
-- ✅ Improvement Suggestions
-- ✅ ATS Score (heuristic estimate)
-- ✅ Download PDF Report
-- ✅ Modern Streamlit UI
+- Upload Resume (PDF)
+- Paste Job Description
+- AI Resume Matching (Sentence Transformers)
+- Match Score (%)
+- Missing Skills Detection
+- Resume Skill Extraction
+- Strengths & Weaknesses
+- Improvement Suggestions
+- ATS Score (heuristic estimate)
+- Download PDF Report
+- Modern Streamlit UI
 
 ## Project Structure
 
