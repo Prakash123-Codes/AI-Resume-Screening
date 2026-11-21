@@ -109,8 +109,8 @@ Works on Python 3.10–3.14.
 
 ## License
 
-This project is provided as-is for educational and portfolio purposes.
+This project is provided as-is for educational purposes.
 =======
 # AI-Resume-Screening
 AI-powered resume screening tool built with Streamlit. Matches resumes against job descriptions using Sentence Transformers, detects matching/missing skills, estimates ATS-friendliness, and generates downloadable PDF reports.
->>>>>>> 7c7272d6320667d8ca8b6c83420e4432eeb8d6a0
+
